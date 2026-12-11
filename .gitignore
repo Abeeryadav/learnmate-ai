@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.db
+*.sqlite3
+uploads/
+*.log
+.streamlit/secrets.toml
